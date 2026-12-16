@@ -1,0 +1,67 @@
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Mahammadali Palsaniya: security engineer and founder of Ideolect">
+</p>
+
+<h3 align="center">Security engineer · Founder of <a href="https://github.com/Ideolect">Ideolect</a></h3>
+
+<p align="center">
+  I build free, non-profit software the whole world can use, starting with security for every company's infrastructure.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ideolect"><img alt="Ideolect on GitHub" src="https://img.shields.io/badge/Ideolect-organization-13202f?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/mzpworkspace/Securenetes"><img alt="Securenetes" src="https://img.shields.io/badge/Securenetes-AGPL--3.0-0b7a65?style=for-the-badge&logo=shield&logoColor=white"></a>
+  <a href="https://www.storive.in"><img alt="Website: storive.in" src="https://img.shields.io/badge/storive.in-website-7aa7ff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+---
+
+## 🏛️ Organizations
+
+<table>
+  <tr>
+    <td width="96" align="center">
+      <a href="https://github.com/Ideolect"><img src="https://github.com/Ideolect.png?size=160" width="72" height="72" alt="Ideolect logo"></a>
+    </td>
+    <td>
+      <a href="https://github.com/Ideolect"><b>Ideolect</b></a><br>
+      My organization for free, non-profit software, funded by donations, not by selling to you.
+      One home for every project below.
+    </td>
+  </tr>
+</table>
+
+## 🛡️ What I'm building
+
+| Project | What it is | Status |
+|---|---|---|
+| **[Securenetes](https://github.com/mzpworkspace/Securenetes)** | Security for the whole world's infrastructure, from startups to large infra: it finds every hole, proves the fix on a mirror of your systems, heals it, locks it, and fights attacks live. Red, blue and purple teams in one tool. | ✅ Live · free · AGPL-3.0 |
+| **Clotser** | A new Ideolect project. | 🚧 Starting |
+| **HMOS** | A public AI, built in the open. | 🧭 Planned |
+| **Renva** | A design app for everyone. | 🧭 Planned |
+| **Ideolect Browser** | A fast, private web browser. | 🧭 Planned |
+
+## ⚙️ How I build
+
+- **Solution first.** Every finding, message and page leads with the fix.
+- **Prove it, then ship it.** In Securenetes, attacks only ever hit a mirror (a duplicate) of your systems, never the live ones. A fix ships only after it passes there.
+- **Honest by default.** What isn't tested on a real system is written down as not tested.
+- **Free for everyone.** Non-profit, open source, and owned by its users.
+
+## 🧰 Tools I work with
+
+<p>
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+</p>
+
+## 🤝 Work with me
+
+Want to use Securenetes, help build it, or support Ideolect's free software? Open an issue on
+[Securenetes](https://github.com/mzpworkspace/Securenetes/issues) or reach me through [storive.in](https://www.storive.in).
+
+<p align="center"><sub>Made in India 🇮🇳 · for everyone, everywhere</sub></p>

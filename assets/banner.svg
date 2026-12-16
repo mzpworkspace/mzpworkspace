@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Mahammadali Palsaniya</title>
+  <desc id="d">Security engineer and founder of Ideolect, building free, non-profit software for everyone.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1320"/><stop offset=".55" stop-color="#13202f"/><stop offset="1" stop-color="#0d2a2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5fd0b4"/><stop offset="1" stop-color="#7aa7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx=".82" cy=".3" r=".5">
+      <stop offset="0" stop-color="#5fd0b4" stop-opacity=".22"/><stop offset="1" stop-color="#5fd0b4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="72" y="118" fill="#5fd0b4" font-size="20" font-weight="600" letter-spacing="4">FOUNDER · IDEOLECT</text>
+    <text x="72" y="184" fill="#ffffff" font-size="60" font-weight="800" letter-spacing="-1">Mahammadali Palsaniya</text>
+    <rect x="72" y="208" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="72" y="256" fill="#c9d4df" font-size="24">Security engineer · Free, non-profit software for the whole world</text>
+  </g>
+  <g transform="translate(980 92)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 0 10 22v46c0 38 26 68 60 80 34-12 60-42 60-80V22L70 0Z" stroke="#ffffff" stroke-opacity=".9" stroke-width="5"/>
+    <path d="M42 74l20 19 38-40" stroke="url(#accent)" stroke-width="9"/>
+  </g>
+</svg>
