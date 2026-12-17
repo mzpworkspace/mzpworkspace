@@ -5,7 +5,7 @@
 <h3 align="center">Security engineer · Founder of <a href="https://github.com/Ideolect">Ideolect</a></h3>
 
 <p align="center">
-  I build free, non-profit software the whole world can use, starting with security for every company's infrastructure.
+  I build non-profit software the whole world can use, starting with security for every company's infrastructure.
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
     </td>
     <td>
       <a href="https://github.com/Ideolect"><b>Ideolect</b></a><br>
-      My organization for free, non-profit software, funded by donations, not by selling to you.
+      My organization for non-profit software, funded by donations.
       One home for every project below.
     </td>
   </tr>
@@ -35,7 +35,7 @@
 
 | Project | What it is | Status |
 |---|---|---|
-| **[Securenetes](https://github.com/mzpworkspace/Securenetes)** | Security for the whole world's infrastructure, from startups to large infra: it finds every hole, proves the fix on a mirror of your systems, heals it, locks it, and fights attacks live. Red, blue and purple teams in one tool. | ✅ Live · free · AGPL-3.0 |
+| **[Securenetes](https://github.com/mzpworkspace/Securenetes)** | Security for the whole world's infrastructure, from startups to large infra: it finds every hole, proves the fix on a mirror of your systems, heals it, locks it, and fights attacks live. Red, blue and purple teams in one tool. | ✅ Live · AGPL-3.0 |
 | **Clotser** | A new Ideolect project. | 🚧 Starting |
 | **HMOS** | A public AI, built in the open. | 🧭 Planned |
 | **Renva** | A design app for everyone. | 🧭 Planned |
@@ -46,7 +46,7 @@
 - **Solution first.** Every finding, message and page leads with the fix.
 - **Prove it, then ship it.** In Securenetes, attacks only ever hit a mirror (a duplicate) of your systems, never the live ones. A fix ships only after it passes there.
 - **Honest by default.** What isn't tested on a real system is written down as not tested.
-- **Free for everyone.** Non-profit, open source, and owned by its users.
+- **Non-profit and open source.** Built in the open, under the AGPL-3.0.
 
 ## 🧰 Tools I work with
 
@@ -61,7 +61,7 @@
 
 ## 🤝 Work with me
 
-Want to use Securenetes, help build it, or support Ideolect's free software? Open an issue on
+Want to use Securenetes, help build it, or support Ideolect's software? Open an issue on
 [Securenetes](https://github.com/mzpworkspace/Securenetes/issues) or reach me through [storive.in](https://www.storive.in).
 
 <p align="center"><sub>Made in India 🇮🇳 · for everyone, everywhere</sub></p>
