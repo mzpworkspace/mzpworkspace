@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Ideolect"><img alt="Ideolect on GitHub" src="https://img.shields.io/badge/Ideolect-organization-13202f?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/mzpworkspace/Securenetes"><img alt="Securenetes" src="https://img.shields.io/badge/Securenetes-AGPL--3.0-0b7a65?style=for-the-badge&logo=shield&logoColor=white"></a>
+  <a href="https://github.com/Ideolect/Securenetes"><img alt="Securenetes: open core, Apache-2.0" src="https://img.shields.io/badge/Securenetes-Apache--2.0-0b7a65?style=for-the-badge&logo=shield&logoColor=white"></a>
   <a href="https://www.storive.in"><img alt="Website: storive.in" src="https://img.shields.io/badge/storive.in-website-7aa7ff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
@@ -35,7 +35,7 @@
 
 | Project | What it is | Status |
 |---|---|---|
-| **[Securenetes](https://github.com/mzpworkspace/Securenetes)** | Security for the whole world's infrastructure, from startups to large infra: it finds every hole, proves the fix on a mirror of your systems, heals it, locks it, and fights attacks live. Red, blue and purple teams in one tool. | ✅ Live · AGPL-3.0 |
+| **[Securenetes](https://github.com/Ideolect/Securenetes)** | Proof-driven security for the whole infrastructure stack, from startups to large infra: it finds the holes, proves each one on an isolated mirror of your systems, heals it with a tested fix, locks it, and fights attacks live. Red, blue and purple teams in one static Go binary. | ✅ Open core · Apache-2.0 |
 | **Clotser** | A new Ideolect project. | 🚧 Starting |
 | **HMOS** | A public AI, built in the open. | 🧭 Planned |
 | **Renva** | A design app for everyone. | 🧭 Planned |
@@ -46,7 +46,7 @@
 - **Solution first.** Every finding, message and page leads with the fix.
 - **Prove it, then ship it.** In Securenetes, attacks only ever hit a mirror (a duplicate) of your systems, never the live ones. A fix ships only after it passes there.
 - **Honest by default.** What isn't tested on a real system is written down as not tested.
-- **Non-profit and open source.** Built in the open, under the AGPL-3.0.
+- **Open source.** The Securenetes core is built in the open under the Apache-2.0 licence, with its packs, benchmark, SIEM content and browser guard in [their own repositories](https://github.com/Ideolect).
 
 ## 🧰 Tools I work with
 
@@ -62,6 +62,12 @@
 ## 🤝 Work with me
 
 Want to use Securenetes, help build it, or support Ideolect's software? Open an issue on
-[Securenetes](https://github.com/mzpworkspace/Securenetes/issues) or reach me through [storive.in](https://www.storive.in).
+[Securenetes](https://github.com/Ideolect/Securenetes/issues) or reach me through [storive.in](https://www.storive.in).
+
+<p>
+  <a href="mailto:mhdali@storive.in"><img alt="Email" src="https://img.shields.io/badge/mhdali@storive.in-07090a?style=flat-square&logo=gmail&logoColor=5fd0b4"></a>
+  <a href="https://x.com/mhdali_140"><img alt="X" src="https://img.shields.io/badge/@mhdali__140-07090a?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mhdali-palsaniya-68233923b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-07090a?style=flat-square&logo=linkedin&logoColor=white"></a>
+</p>
 
 <p align="center"><sub>Made in India 🇮🇳 · for everyone, everywhere</sub></p>
