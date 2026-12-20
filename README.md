@@ -41,6 +41,18 @@
 | **Renva** | A design app for everyone. | 🧭 Planned |
 | **Ideolect Browser** | A fast, private web browser. | 🧭 Planned |
 
+### 📍 Where Securenetes is going
+
+Securenetes follows one master roadmap, and versioned releases come after its tasks:
+
+| Horizon | What it delivers | State on `main` |
+|---|---|---|
+| **0 · Foundation** | plane store, run engine, signing, audit chain, clean architecture | ✅ done |
+| **1 · MVP** | `/v1` API and agent, measured recall, attack agents, proven multi-step chains, live containment on a real cluster, Shadow Mode pilot | 🟡 partly built |
+| **2 · Product** | GCP, Azure, Active Directory, Windows, HA plane on PostgreSQL, data security proven on the mirror, SIEM content | 🟡 partly built |
+| **3 · Frontier** | own eBPF sensor, kernel enforcement, microVM mirror, autonomous investigation with replay proof | 🟡 early parts started |
+| **4 · Category leader** | one console for red, blue and purple, enterprise identity, compliance evidence, mobile and IoT | 🟡 early parts started |
+
 ## ⚙️ How I build
 
 - **Solution first.** Every finding, message and page leads with the fix.
