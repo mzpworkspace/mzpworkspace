@@ -33,31 +33,19 @@
 
 ## 🛡️ What I'm building
 
-| Project | What it is | Status |
-|---|---|---|
-| **[Securenetes](https://github.com/Ideolect/Securenetes)** | Proof-driven security for the whole infrastructure stack, from startups to large infra: it finds the holes, proves each one on an isolated mirror of your systems, heals it with a tested fix, locks it, and fights attacks live. Red, blue and purple teams in one static Go binary. | ✅ Open core · Apache-2.0 |
-| **Clotser** | A new Ideolect project. | 🚧 Starting |
-| **HMOS** | A public AI, built in the open. | 🧭 Planned |
-| **Renva** | A design app for everyone. | 🧭 Planned |
-| **Ideolect Browser** | A fast, private web browser. | 🧭 Planned |
-
-### 📍 Where Securenetes is going
-
-Securenetes follows one master roadmap, and versioned releases come after its tasks:
-
-| Horizon | What it delivers | State on `main` |
-|---|---|---|
-| **0 · Foundation** | plane store, run engine, signing, audit chain, clean architecture | ✅ done |
-| **1 · MVP** | `/v1` API and agent, measured recall, attack agents, proven multi-step chains, live containment on a real cluster, Shadow Mode pilot | 🟡 partly built |
-| **2 · Product** | GCP, Azure, Active Directory, Windows, HA plane on PostgreSQL, data security proven on the mirror, SIEM content | 🟡 partly built |
-| **3 · Frontier** | own eBPF sensor, kernel enforcement, microVM mirror, autonomous investigation with replay proof | 🟡 early parts started |
-| **4 · Category leader** | one console for red, blue and purple, enterprise identity, compliance evidence, mobile and IoT | 🟡 early parts started |
+| Project | What it is |
+|---|---|
+| **[Securenetes](https://github.com/Ideolect/Securenetes)** | One product for the whole fight, from startups to large infra: it finds how an attacker gets in, proves it on an isolated mirror of your systems, heals it with a tested fix, locks it, fights attacks live, checks every defence fires and watches where sensitive data lives. Red, blue and purple teams in one static Go binary, open core under Apache-2.0. |
+| **Clotser** | A new Ideolect project. |
+| **HMOS** | A public AI, built in the open. |
+| **Renva** | A design app for everyone. |
+| **Ideolect Browser** | A fast, private web browser. |
 
 ## ⚙️ How I build
 
 - **Solution first.** Every finding, message and page leads with the fix.
 - **Prove it, then ship it.** In Securenetes, attacks only ever hit a mirror (a duplicate) of your systems, never the live ones. A fix ships only after it passes there.
-- **Honest by default.** What isn't tested on a real system is written down as not tested.
+- **Honest by default.** Nothing is claimed that has not been proven.
 - **Open source.** The Securenetes core is built in the open under the Apache-2.0 licence, with its packs, benchmark, SIEM content and browser guard in [their own repositories](https://github.com/Ideolect).
 
 ## 🧰 Tools I work with
