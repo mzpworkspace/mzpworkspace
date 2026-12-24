@@ -1,73 +1,68 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Mahammadali Palsaniya: security engineer and founder of Ideolect">
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/banner-narrow.svg">
+  <img src="./assets/banner.svg" width="100%" alt="Mahammadali Palsaniya. Security engineer, founder of Ideolect. I find where someone could get in, and prove it.">
+</picture>
 
-<h3 align="center">Security engineer · Founder of <a href="https://github.com/Ideolect">Ideolect</a></h3>
+I build security software that walks into a company the way a stranger would, on a copy, and shows the people who run
+it how far that stranger would get.
 
-<p align="center">
-  I build non-profit software the whole world can use, starting with security for every company's infrastructure.
-</p>
+**[Pencore](https://github.com/Ideolect/Pencore)** · **[Ideolect](https://github.com/Ideolect)** · **[storive.in](https://www.storive.in)** · **[Email](mailto:mhdali@storive.in)** · **[X](https://x.com/mhdali_140)** · **[LinkedIn](https://www.linkedin.com/in/mhdali-palsaniya-68233923b)**
 
-<p align="center">
-  <a href="https://github.com/Ideolect"><img alt="Ideolect on GitHub" src="https://img.shields.io/badge/Ideolect-organization-13202f?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/Ideolect/Securenetes"><img alt="Securenetes: open core, Apache-2.0" src="https://img.shields.io/badge/Securenetes-Apache--2.0-0b7a65?style=for-the-badge&logo=shield&logoColor=white"></a>
-  <a href="https://www.storive.in"><img alt="Website: storive.in" src="https://img.shields.io/badge/storive.in-website-7aa7ff?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-</p>
+## What I build
 
----
+### [Pencore](https://github.com/Ideolect/Pencore)
 
-## 🏛️ Organizations
+One cyber security platform for everything a company runs: code, cloud, servers, networks, containers, databases and
+identities. It finds the bugs, attacks them in an isolated sandbox, and explains each one in an attacker's words.
+Nothing of the company's is ever changed. It is one static Go binary, and anyone can read the source.
 
-<table>
-  <tr>
-    <td width="96" align="center">
-      <a href="https://github.com/Ideolect"><img src="https://github.com/Ideolect.png?size=160" width="72" height="72" alt="Ideolect logo"></a>
-    </td>
-    <td>
-      <a href="https://github.com/Ideolect"><b>Ideolect</b></a><br>
-      My organization for non-profit software, funded by donations.
-      One home for every project below.
-    </td>
-  </tr>
-</table>
+Around it: [packs](https://github.com/Ideolect/Pencore-packs) ·
+[bench](https://github.com/Ideolect/Pencore-bench) ·
+[siem](https://github.com/Ideolect/Pencore-siem) ·
+[guard](https://github.com/Ideolect/Pencore-guard) ·
+[sigma-cli](https://github.com/Ideolect/Pencore-sigma-cli)
 
-## 🛡️ What I'm building
+### [IronPillar & Argon](https://github.com/mzpworkspace/Pensuite-Infra)
 
-| Project | What it is |
+A bug bounty engine. IronPillar, in Python, watches public programs and works only on what is new. Argon, in Rust,
+decides what counts as a finding, so the same evidence always gives the same answer. Hostile files are opened inside
+Firecracker microVMs.
+
+### [Ideolect](https://github.com/Ideolect)
+
+The home of all of it, and of what comes beside Pencore: HMOS, a public AI; Renva, a design app; the Ideolect Browser;
+and Clotser.
+
+## What I build it with
+
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/stack-narrow.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Languages: Go, Rust, C, C++, C#, Python, Java, PHP, JavaScript, TypeScript, HTML, CSS. Frameworks: Node.js, React, Next.js, Vue.js, Express, Three.js. Cloud: AWS, Google Cloud, Azure, Akamai, Oracle Cloud. Platform: Kubernetes, Docker, Linux, GitHub Actions.">
+</picture>
+
+Read some of it:
+
+| Language | In the open |
 |---|---|
-| **[Securenetes](https://github.com/Ideolect/Securenetes)** | One product for the whole fight, from startups to large infra: it finds how an attacker gets in, proves it on an isolated mirror of your systems, heals it with a tested fix, locks it, fights attacks live, checks every defence fires and watches where sensitive data lives. Red, blue and purple teams in one static Go binary, open core under Apache-2.0. |
-| **Clotser** | A new Ideolect project. |
-| **HMOS** | A public AI, built in the open. |
-| **Renva** | A design app for everyone. |
-| **Ideolect Browser** | A fast, private web browser. |
+| **Go** | [the Pencore binary](https://github.com/Ideolect/Pencore/tree/main/internal) |
+| **Rust** | [the Argon verdict engine](https://github.com/mzpworkspace/Pensuite-Infra/tree/main/src) |
+| **Python** | [the IronPillar hunting layer](https://github.com/mzpworkspace/Pensuite-Infra/tree/main/ironpillar) |
+| **C** | [the microVM watchdog](https://github.com/mzpworkspace/Pensuite-Infra/blob/main/scripts/microvm_watchdog.c) |
+| **PHP** | [the WordPress plugin reader](https://github.com/mzpworkspace/Pensuite-Infra/blob/main/scripts/wp_surface_extract.php) |
+| **Java** | [the APK signature oracle](https://github.com/mzpworkspace/Pensuite-Infra/blob/main/scripts/ApksigOracle.java) |
+| **TypeScript, React, Three.js** | [the storive.in studio site](https://github.com/mzpworkspace/okdesign/tree/main/src) |
 
-## ⚙️ How I build
+## How I work
 
-- **Solution first.** Every finding, message and page leads with the fix.
-- **Prove it, then ship it.** In Securenetes, attacks only ever hit a mirror (a duplicate) of your systems, never the live ones. A fix ships only after it passes there.
-- **Honest by default.** Nothing is claimed that has not been proven.
-- **Open source.** The Securenetes core is built in the open under the Apache-2.0 licence, with its packs, benchmark, SIEM content and browser guard in [their own repositories](https://github.com/Ideolect).
+- **Solution first.** Every finding, message and page opens with the answer.
+- **Proof before claims.** A bug is a bug when the attack worked and its marker came back. Until then it is a lead.
+- **Never on the live system.** Attacks run on a copy. People make the changes.
+- **The right language for the job.** C next to the kernel, Rust where a verdict must not move, Go where one file
+  has to run anywhere, TypeScript where a person is looking.
 
-## 🧰 Tools I work with
+## Work with me
 
-<p>
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-</p>
+If you run systems other people depend on, or want to build or back this work, write to
+**[mhdali@storive.in](mailto:mhdali@storive.in)**.
 
-## 🤝 Work with me
-
-Want to use Securenetes, help build it, or support Ideolect's software? Open an issue on
-[Securenetes](https://github.com/Ideolect/Securenetes/issues) or reach me through [storive.in](https://www.storive.in).
-
-<p>
-  <a href="mailto:mhdali@storive.in"><img alt="Email" src="https://img.shields.io/badge/mhdali@storive.in-07090a?style=flat-square&logo=gmail&logoColor=5fd0b4"></a>
-  <a href="https://x.com/mhdali_140"><img alt="X" src="https://img.shields.io/badge/@mhdali__140-07090a?style=flat-square&logo=x&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/mhdali-palsaniya-68233923b"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-07090a?style=flat-square&logo=linkedin&logoColor=white"></a>
-</p>
-
-<p align="center"><sub>Made in India 🇮🇳 · for everyone, everywhere</sub></p>
+<sub>Made in India, for everyone everywhere. Logos belong to their owners and only name the tools I use.</sub>
