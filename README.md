@@ -3,35 +3,36 @@
   <img src="./assets/banner.svg" width="100%" alt="Mahammadali Palsaniya. Security engineer, founder of Ideolect. I find where someone could get in, and prove it.">
 </picture>
 
-I build security software that walks into a company the way a stranger would, on a copy, and shows the people who run
-it how far that stranger would get.
+Most companies learn how they were reached after it has happened. I build the software that shows them first.
 
 **[Pencore](https://github.com/Ideolect/Pencore)** · **[Ideolect](https://github.com/Ideolect)** · **[storive.in](https://www.storive.in)** · **[Email](mailto:mhdali@storive.in)** · **[X](https://x.com/mhdali_140)** · **[LinkedIn](https://www.linkedin.com/in/mhdali-palsaniya-68233923b)**
 
 ## What I build
 
-### [Pencore](https://github.com/Ideolect/Pencore)
+<a href="https://github.com/Ideolect/Pencore"><picture>
+  <source media="(max-width: 640px)" srcset="./assets/pencore-narrow.svg">
+  <img src="./assets/pencore.svg" width="100%" alt="Pencore, one platform for everything a company runs. Find the bugs in code, cloud, servers and data, prove them in a sandbox and never on the live system, explain how each is used and how far it goes, watch every change from then on.">
+</picture></a>
 
-One cyber security platform for everything a company runs: code, cloud, servers, networks, containers, databases and
-identities. It finds the bugs, attacks them in an isolated sandbox, and explains each one in an attacker's words.
-Nothing of the company's is ever changed. It is one static Go binary, and anyone can read the source.
-
+**[Pencore](https://github.com/Ideolect/Pencore)** covers code, cloud, servers, networks, containers, databases and
+identities from one static Go binary. A bug is called proven only when its own attack worked. It changes nothing of the
+company's, and anyone can read the source.
 Around it: [packs](https://github.com/Ideolect/Pencore-packs) ·
 [bench](https://github.com/Ideolect/Pencore-bench) ·
 [siem](https://github.com/Ideolect/Pencore-siem) ·
 [guard](https://github.com/Ideolect/Pencore-guard) ·
 [sigma-cli](https://github.com/Ideolect/Pencore-sigma-cli)
 
-### [IronPillar & Argon](https://github.com/mzpworkspace/Pensuite-Infra)
+<a href="https://github.com/mzpworkspace/Pensuite-Infra"><picture>
+  <source media="(max-width: 640px)" srcset="./assets/argon-narrow.svg">
+  <img src="./assets/argon.svg" width="100%" alt="IronPillar and Argon, a bug bounty engine. What is new in public programs goes to IronPillar, where Python gathers the evidence, then to Argon, where Rust decides: a finding, or nothing at all.">
+</picture></a>
 
-A bug bounty engine. IronPillar, in Python, watches public programs and works only on what is new. Argon, in Rust,
-decides what counts as a finding, so the same evidence always gives the same answer. Hostile files are opened inside
-Firecracker microVMs.
+**[IronPillar & Argon](https://github.com/mzpworkspace/Pensuite-Infra)** is a bug bounty engine that works only on what changed
+since it last looked. Hostile files are opened inside Firecracker microVMs, and nothing is ever submitted without a person.
 
-### [Ideolect](https://github.com/Ideolect)
-
-The home of all of it, and of what comes beside Pencore: HMOS, a public AI; Renva, a design app; the Ideolect Browser;
-and Clotser.
+**[Ideolect](https://github.com/Ideolect)** is the home of it all, and of what comes beside Pencore: HMOS, a public AI;
+Renva, a design app; the Ideolect Browser; and Clotser.
 
 ## What I build it with
 
@@ -40,7 +41,7 @@ and Clotser.
   <img src="./assets/stack.svg" width="100%" alt="Languages: Go, Rust, C, C++, C#, Python, Java, PHP, JavaScript, TypeScript, HTML, CSS. Frameworks: Node.js, React, Next.js, Vue.js, Express, Three.js. Cloud: AWS, Google Cloud, Azure, Akamai, Oracle Cloud. Platform: Kubernetes, Docker, Linux, GitHub Actions.">
 </picture>
 
-Read some of it:
+## Read the code
 
 | Language | In the open |
 |---|---|
@@ -55,14 +56,12 @@ Read some of it:
 ## How I work
 
 - **Solution first.** Every finding, message and page opens with the answer.
-- **Proof before claims.** A bug is a bug when the attack worked and its marker came back. Until then it is a lead.
+- **Proof before claims.** Until the attack worked and its marker came back, it is a lead, not a bug.
 - **Never on the live system.** Attacks run on a copy. People make the changes.
-- **The right language for the job.** C next to the kernel, Rust where a verdict must not move, Go where one file
-  has to run anywhere, TypeScript where a person is looking.
 
 ## Work with me
 
-If you run systems other people depend on, or want to build or back this work, write to
-**[mhdali@storive.in](mailto:mhdali@storive.in)**.
+You run systems other people depend on, or you want to build or back this work:
+**[mhdali@storive.in](mailto:mhdali@storive.in)**
 
 <sub>Made in India, for everyone everywhere. Logos belong to their owners and only name the tools I use.</sub>
